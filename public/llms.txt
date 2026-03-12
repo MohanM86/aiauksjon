@@ -1,0 +1,41 @@
+# AiAuksjon
+
+> AI-drevet auksjonsplattform for konkursbo, industrimaskiner og bedriftsutstyr i Norge.
+
+AiAuksjon er en teknologiplattform som bruker kunstig intelligens til å automatisere auksjonsprosesser. Systemet håndterer verdivurdering, annonseopprettelse, kjøpermatching og budhåndtering.
+
+## Hva er AiAuksjon?
+
+AiAuksjon er infrastrukturen bak digitale auksjoner — ikke en markedsplass i seg selv. Selve markedsplassen kan ligge på andre portaler. Vi leverer systemet og automatiseringen bak.
+
+## Funksjoner
+
+- AI-drevet verdivurdering basert på historiske salgsdata og maskinlæring
+- Automatisk kjøpermatching basert på bransje, kjøpshistorikk og budsjett
+- Automatisert annonseopprettelse og publisering
+- Sanntids budovervåking med mønstergjenkjenning
+- API-integrasjon med eksisterende systemer
+- Full digital sporbarhet av hele prosessen
+
+## Bruksområder
+
+- Konkursbo
+- Industrimaskiner
+- Restaurantutstyr
+- Kjøretøy
+- Restlager
+- Offentlige salg
+
+## Målgruppe
+
+- Bostyrere og advokater
+- Banker og finansinstitusjoner
+- Bedrifter
+- Kommuner og offentlige aktører
+- Investorer og oppkjøpere
+- Plattformer og portaler
+
+## Kontakt
+
+- Nettside: https://aiauksjon.no
+- E-post: kontakt@aiauksjon.no

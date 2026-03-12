@@ -1,0 +1,38 @@
+{
+  "name": "AiAuksjon",
+  "type": "SoftwareApplication",
+  "url": "https://aiauksjon.no",
+  "description": "AI-drevet auksjonsplattform for konkursbo, industrimaskiner og bedriftsutstyr i Norge",
+  "category": "BusinessApplication",
+  "operatingSystem": "Web",
+  "language": "nb-NO",
+  "features": [
+    "AI-drevet verdivurdering",
+    "Automatisk kjøpermatching",
+    "Automatisert annonseopprettelse",
+    "Sanntids budovervåking",
+    "API-integrasjon",
+    "Digital sporbarhet"
+  ],
+  "useCases": [
+    "Konkursbo",
+    "Industrimaskiner",
+    "Restaurantutstyr",
+    "Kjøretøy",
+    "Restlager",
+    "Offentlige salg"
+  ],
+  "targetAudience": [
+    "Bostyrere",
+    "Advokater",
+    "Banker",
+    "Bedrifter",
+    "Kommuner",
+    "Investorer",
+    "Plattformer"
+  ],
+  "contact": {
+    "email": "kontakt@aiauksjon.no",
+    "website": "https://aiauksjon.no"
+  }
+}
